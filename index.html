@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Avanzado - Edición Neón</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-overlay"></div>
+    
+    <main class="container">
+        <header class="main-header">
+            <h1 class="neon-text">Soluciones de Quiz Avanzado</h1>
+            <p class="subtitle">HTML5 | CSS3 | JavaScript ES6+</p>
+        </header>
+
+        <section class="card-grid">
+            <div class="glass-card">
+                <h2>Teoría HTML</h2>
+                <div class="content">
+                    <h3>1. Impacto Semántico</h3>
+                    <p>Reemplazar etiquetas semánticas por divs provoca: 1) Pérdida de accesibilidad para lectores de pantalla (desaparecen los puntos de referencia). 2) Degradación del SEO, ya que los buscadores no identifican la jerarquía del contenido.</p>
+                    
+                    <h3>2. Análisis de Estructura</h3>
+                    <p>Problemas detectados: 1) Error en etiquetas de encabezado (h1 se cierra con h3). 2) Anidamiento incorrecto (article se cierra con section).</p>
+                    
+                    <h3>3. H1 y SEO</h3>
+                    <p>Múltiples etiquetas h1 confunden a los rastreadores sobre el tema principal. Práctica recomendada: Usar un solo h1 para el título principal y h2-h6 para subsecciones.</p>
+                </div>
+            </div>
+
+            <div class="glass-card">
+                <h2>Teoría CSS</h2>
+                <div class="content">
+                    <h3>4. Unidades Absolutas (px)</h3>
+                    <p>Los píxeles fijos no escalan. Una tarjeta de 500px puede verse bien en escritorio, pero desbordará la pantalla y creará scroll horizontal en móviles.</p>
+                    
+                    <h3>5. Corrección de Código</h3>
+                    <p>El .card proporcionado usa paréntesis en lugar de llaves y posicionamiento absoluto sin un padre relativo, lo que rompe el flujo normal del documento.</p>
+                    
+                    <h3>6. Grid vs Flexbox</h3>
+                    <p>Se usa Grid para diseños 2D complejos (filas y columnas simultáneas). Flexbox es ineficiente para alineaciones de cuadrícula estrictas al enfocarse en una sola dimensión.</p>
+                </div>
+            </div>
+
+            <div class="glass-card">
+                <h2>Teoría JS</h2>
+                <div class="content">
+                    <h3>7. Ámbito y Variables</h3>
+                    <p>'var' tiene ámbito de función y elevación (hoisting), lo que permite acceder a variables antes de declararlas sin error, causando fallos lógicos.</p>
+                    
+                    <h3>8. Igualdad (== vs ===)</h3>
+                    <p>'==' realiza conversión de tipos. Si un input devuelve el texto "0" y se compara con 0 usando '==', dará verdadero, saltándose validaciones.</p>
+                    
+                    <h3>9. Problema de Ejecución</h3>
+                    <p>La variable 'input' se define DESPUÉS del escucha de eventos y el querySelector está en una línea separada, causando un error de referencia o acceso nulo.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="practice-area">
+            <h2 class="neon-text">Laboratorio Interactivo</h2>
+            
+            <div class="counter-box glass-card">
+                <h3>Contador de Ciclos (Local Storage)</h3>
+                <div class="display" id="counter-val">0</div>
+                <div class="controls">
+                    <button id="dec">-</button>
+                    <button id="res">Reiniciar</button>
+                    <button id="inc">+</button>
+                </div>
+            </div>
+
+            <h3 class="section-subtitle">Catálogo de Periféricos</h3>
+            <div class="product-showcase" id="product-list">
+                </div>
+
+            <div class="form-container glass-card">
+                <h3>Interfaz de Transmisión de Datos</h3>
+                <form id="contact-form">
+                    <div class="input-group">
+                        <input type="text" id="username" required>
+                        <label>Nombre Completo</label>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" id="user-email" required>
+                        <label>Correo Electrónico</label>
+                    </div>
+                    <div class="input-group">
+                        <textarea id="message" required></textarea>
+                        <label>Mensaje (mínimo 20 caracteres)</label>
+                    </div>
+                    <button type="submit" class="neon-btn data-submit">Enviar Transmisión</button>
+                </form>
+                <div id="form-feedback"></div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
